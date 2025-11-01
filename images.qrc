@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resources/minesweeper_00.png</file>
+        <file>resources/minesweeper_01.png</file>
+        <file>resources/minesweeper_02.png</file>
+        <file>resources/minesweeper_03.png</file>
+        <file>resources/minesweeper_04.png</file>
+        <file>resources/minesweeper_05.png</file>
+        <file>resources/minesweeper_06.png</file>
+        <file>resources/minesweeper_07.png</file>
+        <file>resources/minesweeper_08.png</file>
+        <file>resources/minesweeper_09.png</file>
+        <file>resources/minesweeper_10.png</file>
+        <file>resources/minesweeper_11.png</file>
+        <file>resources/minesweeper_12.png</file>
+        <file>resources/minesweeper_13.png</file>
+        <file>resources/minesweeper_14.png</file>
+        <file>resources/minesweeper_15.png</file>
+    </qresource>
+</RCC>
